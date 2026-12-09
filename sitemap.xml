@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://titanguard132.github.io/venice-ai-private-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://titanguard132.github.io/venice-ai-private-guide/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://titanguard132.github.io/venice-ai-private-guide/fa.html" />
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://titanguard132.github.io/venice-ai-private-guide/fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://titanguard132.github.io/venice-ai-private-guide/fa.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://titanguard132.github.io/venice-ai-private-guide/" />
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-chatgpt-claude.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://titanguard132.github.io/venice-ai-private-guide/venice-ai-api-developers.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://titanguard132.github.io/venice-ai-private-guide/venice-ai-studio-video-image.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>

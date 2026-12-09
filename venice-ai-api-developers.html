@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venice AI Private OpenAI-Compatible API Setup (Cursor, Python, MCP) + $10 Free API Credits</title>
+  <meta name="description" content="How developers plug Venice AI's zero-data-retention OpenAI-compatible API (api.venice.ai/api/v1) into Python, Cursor, VS Code &amp; AI agents in 10 seconds—and claim $10 in free referral credits via ?ref=jLW2QD." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://titanguard132.github.io/venice-ai-private-guide/venice-ai-api-developers.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://titanguard132.github.io/venice-ai-private-guide/venice-ai-api-developers.html" />
+  <meta property="og:title" content="Venice AI Private OpenAI-Compatible API Guide + $10 Free Credits" />
+  <meta property="og:image" content="https://titanguard132.github.io/venice-ai-private-guide/og-venice.png" />
+  <style>
+    :root { --bg:#0c0d10; --surface:#14161c; --text:#f3f4f6; --muted:#a6adbb; --accent:#e11d48; --green:#22c55e; --border:rgba(255,255,255,0.11); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif; background:radial-gradient(circle at top right,#261421 0%,var(--bg) 55%); color:var(--text); line-height:1.7; }
+    a { color:#fda4af; }
+    .wrap { max-width:920px; margin:0 auto; padding:24px 18px 64px; }
+    nav { display:flex; flex-wrap:wrap; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--border); font-size:0.92rem; }
+    .disc { margin:18px 0; padding:14px 16px; background:rgba(245,158,11,0.11); border:1px solid rgba(245,158,11,0.35); border-radius:12px; color:#fde68a; font-size:0.9rem; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:24px; margin:20px 0; }
+    pre { background:#090a0d; border:1px solid var(--border); border-radius:12px; padding:16px; overflow-x:auto; color:#86efac; font-size:0.9rem; }
+    h1 { font-size:clamp(1.6rem,3.4vw,2.25rem); line-height:1.25; margin:0 0 14px; }
+    h2 { font-size:1.3rem; margin:22px 0 10px; }
+    p, li { color:var(--muted); }
+    .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:800; padding:14px 24px; border-radius:12px; margin-top:12px; }
+    footer { margin-top:36px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:0.86rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="./index.html">← Venice AI Main Hub ($10 Credits)</a>
+      <a href="./venice-ai-vs-chatgpt-claude.html">vs. ChatGPT &amp; Claude</a>
+      <a href="./venice-ai-studio-video-image.html">Video &amp; Image Studio</a>
+      <a href="./fa.html">راهنمای فارسی</a>
+    </nav>
+    <div class="disc"><strong>Win-Win Disclosure:</strong> Sign up through <code>https://venice.ai/chat?ref=jLW2QD</code> and upgrade to Venice Pro to receive <strong>$10 in free credits</strong> usable directly on the Venice API (I also receive $10 in credits at $0 extra cost to you).</div>
+    <article class="card">
+      <h1>Drop-In Private OpenAI-Compatible AI API (Zero Data Retention + $10 Free Credits)</h1>
+      <p>Because Venice AI exposes a standard OpenAI-compatible REST endpoint at <code>https://api.venice.ai/api/v1</code>, you can switch existing Python, TypeScript, LangChain, n8n, Cursor, or MCP agent workflows to private zero-data-retention inference in one line of code:</p>
+      <pre><code>from openai import OpenAI
+
+client = OpenAI(
+    api_key="YOUR_VENICE_API_KEY",
+    base_url="https://api.venice.ai/api/v1"
+)
+
+response = client.chat.completions.create(
+    model="llama-3.3-70b",  # Check live model IDs in your Venice dashboard
+    messages=[{"role": "user", "content": "Review this internal architecture draft privately."}]
+)
+print(response.choices[0].message.content)</code></pre>
+      <h2>Why Developers &amp; Engineering Teams Pick Venice API</h2>
+      <ul>
+        <li><strong>Zero Data Retention on native open-source models:</strong> Ideal for proprietary code, internal docs, and sensitive automation pipelines.</li>
+        <li><strong>200+ Models Under One Key:</strong> Swap between uncensored open-source models, reasoning models, image generation, and anonymized frontier models without managing 5 vendor bills.</li>
+        <li><strong>Function Calling, Web Search &amp; Crypto/USDC Billing:</strong> Full agentic tool support plus flexible credit/USDC funding.</li>
+        <li><strong>Start With $10 Free Credits:</strong> Upgrade to Pro via our active referral link below so your $10 welcome credits immediately subsidize API testing.</li>
+      </ul>
+      <a class="btn" href="https://venice.ai/chat?ref=jLW2QD" target="_blank" rel="noopener noreferrer sponsored">Claim $10 Free Venice Pro &amp; API Credits →</a>
+    </article>
+    <footer>Independent developer guide — not affiliated with Venice AI. Verify current API model slugs and pricing in Venice API documentation.</footer>
+  </div>
+</body>
+</html>
