@@ -19,8 +19,15 @@
 - **Telegraph Instant-View (FA — معرفی کامل و ۱۰ دلار هدیه):** https://telegra.ph/هوش-مصنوعی-خصوصی-و-بدون-سانسور-ونیس-Venice-AI--دریافت-۱۰-دلار-اعتبار-رایگان-پرو-12-09
 - **Telegraph Instant-View (FA — استودیو عکس و ویدیو ونیس):** https://telegra.ph/ساخت-عکس-و-ویدیو-با-هوش-مصنوعی-در-Venice-Studio-Flux-Kling-Veo--۱۰-دلار-اعتبار-رایگان-12-09
 - **GitHub Profile Hub (All Active Verified Guides):** https://github.com/TitanGuard132
-- **Linktree Hub:** https://linktr.ee/behroocredit
+- **Linktree Hub (Venice AI at #1 Top CTA):** https://linktr.ee/behroocredit
 - **Substack Publication:** https://behroocreditguide.substack.com/
+- **Substack Article (EN — Full Venice AI Review & $10 Free Pro Credits):** https://behroocreditguide.substack.com/p/venice-ai-review-and-10-free-pro
+- **Substack Article (FA — معرفی کامل ونیس ای‌آی و ۱۰ دلار اعتبار رایگان):** https://behroocreditguide.substack.com/p/venice-ai
+- **Substack Note (Give $10, Get $10):** https://substack.com/@behroocreditguide/note/c-408365797
+- **Tumblr (EN — Private & Uncensored AI + $10 Credits):** https://www.tumblr.com/behroocredit/835541514420649984/venice-ai-pro-claim-10-free-credits-private
+- **Tumblr (FA — راهنمای ونیس ای‌آی):** https://www.tumblr.com/behroocredit/835541591497277440/%D9%88%D9%86%DB%8C%D8%B3-%D8%A7%DB%8C-%D8%A2%DB%8C-venice-ai-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%DB%B1%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1
+- **Rentry Permanent Bilingual Reference Card:** https://rentry.co/venice-ai-10-credits
+- **ReferralCodesOnline (#1 Verified Listing):** https://referralcodesonline.com/codes/venice-ai
 
 ## Why Businesses, Developers & Creators Switch to Venice AI
 1. **True Zero-Data-Retention Privacy (TEE & E2EE):** Conversations are stored encrypted locally in your browser; native open-source models never log or train on your prompts, and frontier closed-source models are accessed via anonymized proxies.
