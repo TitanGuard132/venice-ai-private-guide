@@ -30,3 +30,8 @@
 - **GitHub Public Gist (Employers & Agencies Privacy/ROI Checklist):** https://gist.github.com/TitanGuard132/73351e4bed5aab9a608bd38d8c809dbc
 - **Telegraph Instant-View (EN — Why Employers & Agencies Choose Venice AI):** https://telegra.ph/Why-Employers-Agencies--Founders-Choose-Venice-AI-Over-ChatGPT-Enterprise--10-Free-Pro-Credits-12-09
 - **Telegraph Instant-View (FA — چرا کارفرمایان و شرکت‌ها سراغ ونیس می‌روند؟):** https://telegra.ph/چرا-کارفرمایان-شرکت‌ها-و-فریلنسرها-به-جای-چت‌جی‌پی‌تی-سراغ-Venice-AI-می‌روند--۱۰-دلار-اعتبار-رایگان-12-09
+- **راهنمای تخصصی کارفرمایان و شرکت‌ها (فارسی):** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-employers-fa.html
+- **GitHub Public Gist (Persian Employers & Developers Guide):** https://gist.github.com/TitanGuard132/0c3ee94388572f92c25eebb5a9a62b26
+- **Telegraph Instant-View (EN — Uncensored Models & Privacy Explained):** https://telegra.ph/Venice-AI-Uncensored-Models--Zero-Data-Retention-Privacy-Explained--10-Free-Pro-Credits-12-09
+- **Telegraph Instant-View (FA — راهنمای API خصوصی برای برنامه‌نویسان):** https://telegra.ph/راهنمای-API-خصوصی-ونیس-ای‌آی-سازگار-با-OpenAI-برای-برنامه‌نویسان--۱۰-دلار-اعتبار-رایگان-12-09
+- **GitHub Release v1.0.0 (Quick-Start Summary):** https://github.com/TitanGuard132/venice-ai-private-guide/releases/tag/v1.0.0

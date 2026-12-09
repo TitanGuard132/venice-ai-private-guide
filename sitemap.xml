@@ -36,6 +36,16 @@
   </url>
   <url>
     <loc>https://titanguard132.github.io/venice-ai-private-guide/venice-ai-for-businesses-employers.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://titanguard132.github.io/venice-ai-private-guide/venice-ai-for-businesses-employers.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://titanguard132.github.io/venice-ai-private-guide/venice-ai-employers-fa.html" />
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://titanguard132.github.io/venice-ai-private-guide/venice-ai-employers-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://titanguard132.github.io/venice-ai-private-guide/venice-ai-employers-fa.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://titanguard132.github.io/venice-ai-private-guide/venice-ai-for-businesses-employers.html" />
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
