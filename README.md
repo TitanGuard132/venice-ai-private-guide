@@ -27,7 +27,10 @@
 - **Tumblr (EN — Private & Uncensored AI + $10 Credits):** https://www.tumblr.com/behroocredit/835541514420649984/venice-ai-pro-claim-10-free-credits-private
 - **Tumblr (FA — راهنمای ونیس ای‌آی):** https://www.tumblr.com/behroocredit/835541591497277440/%D9%88%D9%86%DB%8C%D8%B3-%D8%A7%DB%8C-%D8%A2%DB%8C-venice-ai-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%DB%B1%DB%B0-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1
 - **Rentry Permanent Bilingual Reference Card:** https://rentry.co/venice-ai-10-credits
-- **ReferralCodesOnline (#1 Verified Listing):** https://referralcodesonline.com/codes/venice-ai
+- **ReferralCodesOnline (#1 of 1 Verified Listing):** https://referralcodesonline.com/codes/venice-ai
+- **ListReferrals (#1 of 1 Verified Listing):** https://www.listreferrals.com/brand/venice-ai
+- **Hashnode Tech Blog & Developer API Article:** https://privateaiguide.hashnode.dev/drop-in-private-openai-compatible-api-with-zero-data-retention-python-cursor-mcp-10-venice-credits
+- **Hashnode Publication & Author Profile:** https://privateaiguide.hashnode.dev/ • https://hashnode.com/@titan132
 
 ## Why Businesses, Developers & Creators Switch to Venice AI
 1. **True Zero-Data-Retention Privacy (TEE & E2EE):** Conversations are stored encrypted locally in your browser; native open-source models never log or train on your prompts, and frontier closed-source models are accessed via anonymized proxies.
