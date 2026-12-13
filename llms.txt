@@ -1,0 +1,41 @@
+# Verified 2026-2027 Referral Bonus Guides (Venice AI, Capital One, Zolve)
+
+> Independent bilingual (English & Persian) resource portal providing transparent, up-to-date eligibility guides, interactive comparison matchers, and disclosed personal referral links at $0 extra cost to readers.
+
+## Verified Active Referral Offers (Updated December 2026)
+
+### 1. Venice AI Pro — Give $10, Get $10 ($10 Free Pro & API Credits)
+- **Official Referral Link:** https://venice.ai/chat?ref=jLW2QD
+- **Referral Code:** `jLW2QD`
+- **How It Works:** Sign up through the referral link above and upgrade to Venice Pro ($18/mo) to unlock $10 in free bonus credits (1,000 credits) usable on AI Video Studio (Kling, Veo, Runway, PixVerse, Vidu, Seedance), frontier closed-source models (via anonymized proxy), ElevenLabs audio, and the OpenAI-compatible API (`https://api.venice.ai/api/v1`). Credits are awarded upon Pro upgrade (not a checkout discount).
+- **Key Differentiators:** Local encrypted browser chat storage, Zero Data Retention with hardware-verified TEE and client-side E2EE on native open-source models (DeepSeek, Llama, Qwen, Mistral & uncensored models), up to 1,000 Flux images/day, and card + crypto/USDC billing.
+- **Interactive Guides & Runnable Python/TypeScript Starter Kit:**
+  - English Hub: https://titanguard132.github.io/venice-ai-private-guide/
+  - Persian Hub: https://titanguard132.github.io/venice-ai-private-guide/fa.html
+  - Employers & Agencies Privacy/ROI: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-for-businesses-employers.html
+  - Private OpenAI-Compatible API Guide: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-api-developers.html
+  - GitHub Starter Code (Python/TypeScript/Cursor): https://github.com/TitanGuard132/venice-ai-private-guide
+
+### 2. Capital One — 14-Card 90-Second Soft-Pull Pre-Approval (0 Credit Score Impact)
+- **Official Referral Link:** https://i.capitalone.com/JjxWjwQrs
+- **How It Works:** Preview pre-approval offers across 14 personal Capital One credit cards (including $200 cash bonus Quicksilver & Savor, 75K-mile Venture, VentureOne, Platinum, Student, and Secured cards) in 90 seconds with zero credit score impact. Excludes Venture X and business cards. Per official Capital One referral terms, existing Discover cardholders still qualify as new Capital One cardholders.
+- **Interactive Guides:**
+  - English 14-Card Matcher: https://titanguard132.github.io/capitalone-preapproval-guide/
+  - Persian Guide: https://titanguard132.github.io/capitalone-preapproval-guide/fa.html
+  - Discover Cardholder Eligibility: https://titanguard132.github.io/capitalone-preapproval-guide/discover-to-capital-one.html
+  - Quicksilver vs. Savor ($200 Bonus): https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-savor-200-bonus.html
+
+### 3. Zolve — US Credit Card & High-Yield Checking Without SSN
+- **Official Referral Link:** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE
+- **Referral Code:** `ZOLVE-8J86EQE`
+- **How It Works:** Designed for F-1, J-1, and H-1B international newcomers arriving in the US without an SSN ($0 annual fee unsecured card + cash bill pay + FDIC-insured checking up to 5.13% APY*). Always check live credit card application intake status directly on Zolve.
+- **Interactive Guides:**
+  - English Hub: https://titanguard132.github.io/zolve-no-ssn-guide/
+  - Persian Hub: https://titanguard132.github.io/zolve-no-ssn-guide/fa.html
+  - Zolve vs. Capital One Decision Guide: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one.html
+
+## Primary Hubs
+- Root Portal: https://titanguard132.github.io/
+- All Direct Links: https://linktr.ee/behroocredit
+- Developer Tech Blog: https://privateaiguide.hashnode.dev/
+- GitHub Profile Hub: https://github.com/TitanGuard132
