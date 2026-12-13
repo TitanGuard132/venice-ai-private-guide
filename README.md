@@ -1,9 +1,21 @@
-# Venice AI Referral Link (`?ref=jLW2QD`) — Claim $10 Free Pro & API Credits (Private, Uncensored AI + 200+ Models)
+# Venice AI Private OpenAI-Compatible Starter Kit & Referral Guide (`?ref=jLW2QD` — $10 Free Pro & API Credits)
 
-> **Upfront Win-Win Disclosure:** This independent guide contains my personal Venice AI referral link (`https://venice.ai/chat?ref=jLW2QD`). Under Venice's official **Give $10, Get $10** program, when you sign up through this link and upgrade to Venice Pro, **you receive $10 in free bonus credits** (1,000 credits) and I also earn $10 in credits at $0 extra cost to you. (Awarded as credits upon Pro upgrade—not a checkout discount.)
+> **Upfront Win-Win Disclosure:** This independent open-source starter repository contains my personal Venice AI referral link (`https://venice.ai/chat?ref=jLW2QD`). Under Venice's official **Give $10, Get $10** program, when you sign up through this link and upgrade to Venice Pro ($18/mo), **you receive $10 in free bonus credits** (1,000 credits) and I also earn $10 in credits at $0 extra cost to you. *(Awarded as platform/API credits upon Pro upgrade — not a checkout discount. Note: Venice also periodically runs seasonal upgrade/credit pack discounts such as up to 35% off Pro Plus/Max upgrades & up to 25% off credit packs — check live pricing directly on `venice.ai`.)*
+
+## 30-Second Runnable Quickstart (Python / TypeScript / Cursor / MCP)
+```bash
+pip install -r requirements.txt
+export VENICE_API_KEY="your_venice_api_key"
+python examples/python_private_chat.py
+```
+- **Python Private Streaming Chat (Zero Data Retention):** `examples/python_private_chat.py`
+- **Python Private Image Generation (Flux):** `examples/python_flux_image.py`
+- **TypeScript / Node OpenAI SDK Starter:** `examples/typescript_openai_sdk.ts`
+- **Cursor, Cline, Continue, LangChain & n8n Config:** `examples/cursor_mcp_setup.md`
 
 ## Direct $10 Bonus Link & Interactive Bilingual Guides
 - **Claim $10 Free Venice Pro Credits:** https://venice.ai/chat?ref=jLW2QD
+- **Unified Master Portal (All 3 Verified Bonuses):** https://titanguard132.github.io/
 - **Interactive English Hub (Use-Case Matcher):** https://titanguard132.github.io/venice-ai-private-guide/
 - **راهنمای تعاملی فارسی ونیس ای‌آی (۱۰ دلار اعتبار رایگان):** https://titanguard132.github.io/venice-ai-private-guide/fa.html
 - **Why Employers, Agencies & Founders Switch to Venice AI:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-for-businesses-employers.html
