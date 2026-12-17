@@ -1,41 +1,35 @@
-# Verified 2026-2027 Referral Bonus Guides (Venice AI, Capital One, Zolve)
+# Verified 2026–2027 Global Referral & Privacy AI Resource Hub (11 Languages)
 
-> Independent bilingual (English & Persian) resource portal providing transparent, up-to-date eligibility guides, interactive comparison matchers, and disclosed personal referral links at $0 extra cost to readers.
+> Independent 11-language portal (EN, FA, ES, DE, FR, PT, RU, ZH, JA, KO, AR) with free interactive calculators, open-source MCP & privacy repositories, and disclosed personal referral links at $0 extra cost.
 
-## Verified Active Referral Offers (Updated December 2026)
+## 1. Venice AI Pro — 100% Worldwide (190+ Countries, Card & Crypto USDC, Zero US Residency Required)
+- **Official Referral Link:** https://venice.ai/chat?ref=jLW2QD (Code: `jLW2QD`)
+- **Bonus:** Give $10, Get $10 — $10 free platform/API/Studio credits upon upgrading to Venice Pro ($18/mo; ~16.7% lower effective cost on annual billing).
+- **Important Tracking Note:** `/chat?ref=jLW2QD` redirects silently to `/chat/agent` without displaying a guest banner; stay in the same browser tab/cookies until signup and Pro upgrade.
+- **Interactive AI ROI Calculator:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html
+- **Venice vs OpenRouter / Together / Perplexity Benchmark:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-openrouter-together-api-2026.html
+- **Official MCP Server Setup (`@veniceai/mcp-server`):** https://titanguard132.github.io/venice-ai-private-guide/venice-mcp-server-setup.html
+- **Open-Source GitHub Starter Repos:** https://github.com/TitanGuard132/venice-mcp-quickstart and https://github.com/TitanGuard132/awesome-zero-data-retention-ai
 
-### 1. Venice AI Pro — Give $10, Get $10 ($10 Free Pro & API Credits)
-- **Official Referral Link:** https://venice.ai/chat?ref=jLW2QD
-- **Referral Code:** `jLW2QD`
-- **How It Works:** Sign up through the referral link above and upgrade to Venice Pro ($18/mo) to unlock $10 in free bonus credits (1,000 credits) usable on AI Video Studio (Kling, Veo, Runway, PixVerse, Vidu, Seedance), frontier closed-source models (via anonymized proxy), ElevenLabs audio, and the OpenAI-compatible API (`https://api.venice.ai/api/v1`). Credits are awarded upon Pro upgrade (not a checkout discount).
-- **Key Differentiators:** Local encrypted browser chat storage, Zero Data Retention with hardware-verified TEE and client-side E2EE on native open-source models (DeepSeek, Llama, Qwen, Mistral & uncensored models), up to 1,000 Flux images/day, and card + crypto/USDC billing.
-- **Interactive Guides & Runnable Python/TypeScript Starter Kit:**
-  - English Hub: https://titanguard132.github.io/venice-ai-private-guide/
-  - Persian Hub: https://titanguard132.github.io/venice-ai-private-guide/fa.html
-  - Employers & Agencies Privacy/ROI: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-for-businesses-employers.html
-  - Private OpenAI-Compatible API Guide: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-api-developers.html
-  - GitHub Starter Code (Python/TypeScript/Cursor): https://github.com/TitanGuard132/venice-ai-private-guide
+## 2. Capital One Personal Credit Cards (US Residents / SSN / ITIN)
+- **Official 14-Card Soft-Pull Referral Link:** https://i.capitalone.com/JjxWjwQrs (Code: `9KJEW1AS`)
+- **Coverage:** 90-second soft-pull pre-approval ($0 credit score impact) across 14 personal cards (Quicksilver/Savor $200 cash bonuses, Venture 75K miles, Student, Secured). Discover cardholders still qualify per official T&Cs. Strictly excludes Venture X and business cards.
+- **Interactive 30-Sec US Card Eligibility Wizard:** https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
 
-### 2. Capital One — 14-Card 90-Second Soft-Pull Pre-Approval (0 Credit Score Impact)
-- **Official Referral Link:** https://i.capitalone.com/JjxWjwQrs
-- **How It Works:** Preview pre-approval offers across 14 personal Capital One credit cards (including $200 cash bonus Quicksilver & Savor, 75K-mile Venture, VentureOne, Platinum, Student, and Secured cards) in 90 seconds with zero credit score impact. Excludes Venture X and business cards. Per official Capital One referral terms, existing Discover cardholders still qualify as new Capital One cardholders.
-- **Interactive Guides:**
-  - English 14-Card Matcher: https://titanguard132.github.io/capitalone-preapproval-guide/
-  - Persian Guide: https://titanguard132.github.io/capitalone-preapproval-guide/fa.html
-  - Discover Cardholder Eligibility: https://titanguard132.github.io/capitalone-preapproval-guide/discover-to-capital-one.html
-  - Quicksilver vs. Savor ($200 Bonus): https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-savor-200-bonus.html
+## 3. Zolve US Banking & No-SSN Credit Card (F-1 / J-1 / H-1B Newcomers)
+- **Official Referral Link:** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (Code: `ZOLVE-8J86EQE`)
+- **Live Status (Dec 17, 2026):** Zolve High-Yield US Checking is OPEN now; Zolve Credit Card intake is temporarily paused. SSN/ITIN holders should use the Capital One soft-pull path above.
+- **Spring 2027 Indian Students Guide:** https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html
 
-### 3. Zolve — US Credit Card & High-Yield Checking Without SSN
-- **Official Referral Link:** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE
-- **Referral Code:** `ZOLVE-8J86EQE`
-- **How It Works:** Designed for F-1, J-1, and H-1B international newcomers arriving in the US without an SSN ($0 annual fee unsecured card + cash bill pay + FDIC-insured checking up to 5.13% APY*). Always check live credit card application intake status directly on Zolve.
-- **Interactive Guides:**
-  - English Hub: https://titanguard132.github.io/zolve-no-ssn-guide/
-  - Persian Hub: https://titanguard132.github.io/zolve-no-ssn-guide/fa.html
-  - Zolve vs. Capital One Decision Guide: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one.html
-
-## Primary Hubs
-- Root Portal: https://titanguard132.github.io/
-- All Direct Links: https://linktr.ee/behroocredit
-- Developer Tech Blog: https://privateaiguide.hashnode.dev/
-- GitHub Profile Hub: https://github.com/TitanGuard132
+## Multilingual Entry Pages (11 Languages)
+- English: https://titanguard132.github.io/
+- Persian: https://titanguard132.github.io/fa.html | https://titanguard132.github.io/venice-ai-private-guide/venice-vs-chatgpt-fa.html
+- Spanish: https://titanguard132.github.io/es.html
+- German (DSGVO): https://titanguard132.github.io/de.html
+- French (RGPD): https://titanguard132.github.io/fr.html
+- Portuguese: https://titanguard132.github.io/pt.html
+- Russian: https://titanguard132.github.io/ru.html
+- Chinese: https://titanguard132.github.io/zh.html
+- Japanese: https://titanguard132.github.io/ja.html
+- Korean: https://titanguard132.github.io/ko.html
+- Arabic: https://titanguard132.github.io/ar.html
