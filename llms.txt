@@ -3,9 +3,9 @@
 > Independent 11-language portal (EN, FA, ES, DE, FR, PT, RU, ZH, JA, KO, AR) with free interactive calculators, open-source MCP & privacy repositories, and disclosed personal referral links at $0 extra cost.
 
 ## 1. Venice AI Pro — 100% Worldwide (190+ Countries, Card & Crypto USDC, Zero US Residency Required)
-- **Official Referral Link:** https://venice.ai/chat?ref=jLW2QD (Code: `jLW2QD`)
+- **Official Referral Link:** https://venice.ai/chat?ref=BP-eH2 (Code: `BP-eH2`)
 - **Bonus:** Give $10, Get $10 — $10 free platform/API/Studio credits upon upgrading to Venice Pro ($18/mo; ~16.7% lower effective cost on annual billing).
-- **Important Tracking Note:** `/chat?ref=jLW2QD` redirects silently to `/chat/agent` without displaying a guest banner; stay in the same browser tab/cookies until signup and Pro upgrade.
+- **Important Tracking Note:** `/chat?ref=BP-eH2` redirects silently to `/chat/agent` without displaying a guest banner; stay in the same browser tab/cookies until signup and Pro upgrade.
 - **Interactive AI ROI Calculator:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html
 - **Venice vs OpenRouter / Together / Perplexity Benchmark:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-openrouter-together-api-2026.html
 - **Official MCP Server Setup (`@veniceai/mcp-server`):** https://titanguard132.github.io/venice-ai-private-guide/venice-mcp-server-setup.html
@@ -18,7 +18,7 @@
 
 ## 3. Zolve US Banking & No-SSN Credit Card (F-1 / J-1 / H-1B Newcomers)
 - **Official Referral Link:** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (Code: `ZOLVE-8J86EQE`)
-- **Live Status (Dec 17, 2026):** Zolve High-Yield US Checking is OPEN now; Zolve Credit Card intake is temporarily paused. SSN/ITIN holders should use the Capital One soft-pull path above.
+- **Live Status (Dec 19, 2026):** Zolve High-Yield US Checking is OPEN now; Zolve Credit Card intake is temporarily paused. SSN/ITIN holders should use the Capital One soft-pull path above.
 - **Spring 2027 Indian Students Guide:** https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html
 
 ## Multilingual Entry Pages (11 Languages)

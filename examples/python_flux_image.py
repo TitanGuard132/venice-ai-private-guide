@@ -1,6 +1,6 @@
 """
 Venice AI Private Image Generation (Flux) via OpenAI-Compatible Endpoint
-Claim $10 free Pro & API credits: https://venice.ai/chat?ref=jLW2QD
+Claim $10 free Pro & API credits: https://venice.ai/chat?ref=BP-eH2
 """
 import base64
 import os

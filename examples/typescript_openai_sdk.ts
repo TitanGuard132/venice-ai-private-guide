@@ -1,5 +1,5 @@
 // Venice AI Drop-In Private OpenAI-Compatible TypeScript Starter
-// Claim $10 free Pro & API credits: https://venice.ai/chat?ref=jLW2QD
+// Claim $10 free Pro & API credits: https://venice.ai/chat?ref=BP-eH2
 import OpenAI from "openai";
 
 async function main() {

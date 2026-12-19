@@ -1,6 +1,6 @@
 """
 Venice AI Drop-In Private OpenAI-Compatible Python Starter (Zero Data Retention)
-Claim $10 free Pro & API credits via Give $10, Get $10: https://venice.ai/chat?ref=jLW2QD
+Claim $10 free Pro & API credits via Give $10, Get $10: https://venice.ai/chat?ref=BP-eH2
 (Upfront disclosure: disclosed personal referral link; credits awarded upon Pro upgrade.)
 """
 import os
