@@ -117,3 +117,4 @@ python examples/python_private_chat.py
 - **Telegraph Instant-View (EN — Uncensored Models & Privacy Explained):** https://telegra.ph/Venice-AI-Uncensored-Models--Zero-Data-Retention-Privacy-Explained--10-Free-Pro-Credits-12-09
 - **Telegraph Instant-View (FA — راهنمای API خصوصی برای برنامه‌نویسان):** https://telegra.ph/راهنمای-API-خصوصی-ونیس-ای‌آی-سازگار-با-OpenAI-برای-برنامه‌نویسان--۱۰-دلار-اعتبار-رایگان-12-09
 - **GitHub Release v1.0.0 (Quick-Start Summary):** https://github.com/TitanGuard132/venice-ai-private-guide/releases/tag/v1.0.0
+- **Venice AI Worldwide 190+ Countries Card & USDC Crypto Guide (Code BP-eH2 — Dec 2026):** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-usdc-crypto-global-190-countries-2026.html
