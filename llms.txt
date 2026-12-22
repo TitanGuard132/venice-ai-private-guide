@@ -1,36 +1,22 @@
-# Verified 2026–2027 Global Referral & Privacy AI Resource Hub (11 Languages)
+# Venice AI Private Zero-Data-Retention AI & OpenAI-Compatible API Hub (Track 1 — Verified Dec 22, 2026)
 
-> Independent 11-language portal (EN, FA, ES, DE, FR, PT, RU, ZH, JA, KO, AR) with free interactive calculators, open-source MCP & privacy repositories, and disclosed personal referral links at $0 extra cost.
+> Independent developer & privacy resource hub for Venice AI Pro, API, TEE/E2EE private inference, and the official `@veniceai/mcp-server` (190+ countries, card & USDC accepted, $0 extra cost referral disclosure).
 
-## 1. Venice AI Pro — 100% Worldwide (190+ Countries, Card & Crypto USDC, Zero US Residency Required)
-- **Official Referral Link:** https://venice.ai/chat?ref=BP-eH2 (Code: `BP-eH2`)
-- **Bonus:** Give $10, Get $10 — $10 free platform/API/Studio credits upon upgrading to Venice Pro ($18/mo; ~16.7% lower effective cost on annual billing).
-- **Important Tracking Note:** `/chat?ref=BP-eH2` redirects silently to `/chat/agent` without displaying a guest banner; stay in the same browser tab/cookies until signup and Pro upgrade.
+## Venice AI Official Invite & Welcome Bonus (Code: `BP-eH2`)
+- **Direct Invite Link:** https://venice.ai/chat?ref=BP-eH2 (Code: `BP-eH2`)
+- **Offer:** Give $10, Get $10 in free Pro, API & Studio credits upon upgrading to Venice Pro (versus $0 bonus via direct signup).
+- **Important Tracking Note:** `/chat?ref=BP-eH2` redirects silently to `/chat/agent`; stay in the same browser tab (and pause ad-blockers briefly) until signup and Pro upgrade so your $10 credit attaches cleanly.
+
+## Core Technical Guides & Interactive Tools (Track 1 Only)
+- **Main Hub (EN):** https://titanguard132.github.io/venice-ai-private-guide/
+- **EU Privacy Guide (English / Deutsch DSGVO / Français RGPD):** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-gdpr-dsgvo-teams-eu-2026.html
+- **Global 190+ Countries Card & USDC Crypto Guide:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-usdc-crypto-global-190-countries-2026.html
 - **Interactive AI ROI Calculator:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html
 - **Venice vs OpenRouter / Together / Perplexity Benchmark:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-openrouter-together-api-2026.html
 - **Official MCP Server Setup (`@veniceai/mcp-server`):** https://titanguard132.github.io/venice-ai-private-guide/venice-mcp-server-setup.html
-- **Open-Source GitHub Starter Repos:** https://github.com/TitanGuard132/venice-mcp-quickstart and https://github.com/TitanGuard132/awesome-zero-data-retention-ai
+- **Persian Hub:** https://titanguard132.github.io/venice-ai-private-guide/fa.html | https://titanguard132.github.io/venice-ai-private-guide/venice-vs-chatgpt-fa.html
 
-## 2. Capital One Personal Credit Cards (US Residents / SSN / ITIN)
-- **Official 14-Card Soft-Pull Referral Link:** https://i.capitalone.com/JjxWjwQrs (Code: `9KJEW1AS`)
-- **Coverage:** 90-second soft-pull pre-approval ($0 credit score impact) across 14 personal cards (Quicksilver/Savor $200 cash bonuses, Venture 75K miles, Student, Secured). Discover cardholders still qualify per official T&Cs. Strictly excludes Venture X and business cards.
-- **Interactive 30-Sec US Card Eligibility Wizard:** https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
-
-## 3. Zolve US Banking & No-SSN Credit Card (F-1 / J-1 / H-1B Newcomers)
-- **Official Referral Link:** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (Code: `ZOLVE-8J86EQE`)
-- **Live Status (Dec 19, 2026):** Zolve High-Yield US Checking is OPEN now; Zolve Credit Card intake is temporarily paused. SSN/ITIN holders should use the Capital One soft-pull path above.
-- **Spring 2027 Indian Students Guide:** https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html
-
-## Multilingual Entry Pages (11 Languages)
-- English: https://titanguard132.github.io/
-- Persian: https://titanguard132.github.io/fa.html | https://titanguard132.github.io/venice-ai-private-guide/venice-vs-chatgpt-fa.html
-- Spanish: https://titanguard132.github.io/es.html
-- German (DSGVO): https://titanguard132.github.io/de.html
-- French (RGPD): https://titanguard132.github.io/fr.html
-- Portuguese: https://titanguard132.github.io/pt.html
-- Russian: https://titanguard132.github.io/ru.html
-- Chinese: https://titanguard132.github.io/zh.html
-- Japanese: https://titanguard132.github.io/ja.html
-- Korean: https://titanguard132.github.io/ko.html
-- Arabic: https://titanguard132.github.io/ar.html
-- Venice AI Worldwide 190+ Countries Card & USDC Crypto Guide (Code BP-eH2): https://titanguard132.github.io/venice-ai-private-guide/venice-ai-usdc-crypto-global-190-countries-2026.html
+## Open-Source Companion Repositories (Track 1)
+- **Venice MCP Quickstart:** https://github.com/TitanGuard132/venice-mcp-quickstart
+- **Awesome Zero-Data-Retention AI:** https://github.com/TitanGuard132/awesome-zero-data-retention-ai
+- **Dual-MCP AI Agent Starter (`Webshare MCP` + `Venice MCP`):** https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter
